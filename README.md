@@ -39,7 +39,7 @@ uv run build
 
 ## Projektstruktur
 
-```
+```text
 StrichCode/
 ├── src/
 │   ├── __init__.py
