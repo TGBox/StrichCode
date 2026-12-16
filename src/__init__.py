@@ -1,0 +1,1 @@
+"""StrichCode package."""
