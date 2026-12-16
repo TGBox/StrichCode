@@ -1,23 +1,22 @@
+"""Application entry point for StrichCode."""
+
 import sys
 
-from PySide6.QtCore import Qt
-from PySide6.QtWidgets import QApplication, QLabel, QMainWindow
+from PySide6.QtWidgets import QApplication
 
-
-class MainWindow(QMainWindow):
-    def __init__(self):
-        super().__init__()
-        self.setWindowTitle("StrichCode")
-        self.resize(800, 600)
-        label = QLabel("Hallo aus StrichCode!", alignment=Qt.AlignmentFlag.AlignCenter)
-        self.setCentralWidget(label)
+from src.ui.main_window import MainWindow
 
 
 def main() -> None:
+    """Launch the StrichCode desktop application."""
     app = QApplication(sys.argv)
+    app.setApplicationName("StrichCode")
+    app.setOrganizationName("StrichCode")
+
     window = MainWindow()
     window.show()
     sys.exit(app.exec())
+
 
 if __name__ == "__main__":
     main()

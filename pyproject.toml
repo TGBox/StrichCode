@@ -1,12 +1,15 @@
 [project]
 name = "StrichCode"
-version = "0.1.0"
+version = "0.2.0"
 description = "A python app to generate drawing templates from pictures."
 requires-python = ">=3.11"
 authors = [
     { name = "Daniel Rösch", email = "daniel.roesch91@gmail.com" }
 ]
 dependencies = [
+    "numpy>=2.4.6",
+    "opencv-python-headless>=5.1.0.95",
+    "pillow>=13.0.0",
     "pyside6",
 ]
 
