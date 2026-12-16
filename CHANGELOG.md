@@ -1,8 +1,12 @@
 # Changelog
 
+## SemVer v0.2.1
+
+- 2026-12-16 (4f174a7): feat: add spec file and update project structure
+
 ## SemVer v0.2.0
 
-- 2026-12-16 (3a0d44c): feat: first draft
+- 2026-12-16 (060f7df): feat: first draft
 
 ## SemVer v0.1.0
 
